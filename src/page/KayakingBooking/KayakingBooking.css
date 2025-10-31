@@ -1,0 +1,163 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: #222;
+  margin: 0;
+}
+
+.booking-page {
+  max-width: 100%;
+  margin: auto;
+  padding: 1rem 2rem;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+}
+
+.logo {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-icon {
+  background: #000;
+  color: #fff;
+  border-radius: 50%;
+  padding: 3px 7px;
+  font-size: 0.8rem;
+}
+
+.search-btn {
+  background: #ffcc00;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.booking-container {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.details-section {
+  flex: 2;
+}
+
+.summary-card {
+  flex: 1;
+  background: #fafafa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.activity-image {
+  height: 25%;
+  width: 80%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.date-options,
+.time-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.date-btn,
+.time-btn {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.date-btn.active,
+.time-btn.active {
+  background: #ffcc00;
+  border-color: #ffcc00;
+}
+
+.time-btn.sold {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.timezone {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.about {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.quantity-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.quantity-control button {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.price-details {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.price-details p {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+
+.summary-card h3 {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.confirm-btn {
+  width: 100%;
+  background: #eac90f;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.confirm-btn:hover {
+  background: #ccc;
+}
